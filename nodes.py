@@ -100,5 +100,5 @@ NODE_CLASS_MAPPINGS = {
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "LTXFastDiffVAEPatch": "LTX Fast DiffVAE Patch",
+    "LTXFastDiffVAEPatch": "LTX Fast DiffVAE",
 }

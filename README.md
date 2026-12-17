@@ -23,7 +23,7 @@ pip install -r requirements.txt
 
 ## Usage
 
-Place the **`LTX Fast DiffVAE Patch`** node between your VAE loader and **`VAE Decode`** (or **`VAE Decode (Tiled)`**).
+Place the **`LTX Fast DiffVAE`** node between your VAE loader and **`VAE Decode`** (or **`VAE Decode (Tiled)`**).
 
 <img width="1025" height="398" alt="Screenshot 2026-12-16 174123" src="https://github.com/user-attachments/assets/84c63496-6648-4f35-a869-eb63acf06097" />
 
