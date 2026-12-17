@@ -1,6 +1,6 @@
 # ComfyUI-LTX-Fast-DiffVAE
 
-~2x faster, lower-VRAM lossless decoding in ComfyUI for the **LTX-2.5 Diffusion Video VAE** (`ltx-2.5-video-vae-bf16.safetensors` / DiffVAE). This only accelerates the DiffVAE — not the convolutional VAE (`ltx-2.5-video-vae-conv-bf16.safetensors`).
+~2x faster, lower-VRAM lossless decoding in ComfyUI for the **LTX-2.5 Diffusion Video VAE** (`ltx-2.5-video-vae-bf16.safetensors`). This only accelerates the Diffusion VAE — not the convolutional VAE (`ltx-2.5-video-vae-conv-bf16.safetensors`).
 
 
 ## Features
